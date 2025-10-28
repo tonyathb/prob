@@ -1,0 +1,7 @@
+C:\Users\tbele\source\repos\MVC\Vegatables\bin\Debug\Vegatables.exe.config
+C:\Users\tbele\source\repos\MVC\Vegatables\bin\Debug\Vegatables.exe
+C:\Users\tbele\source\repos\MVC\Vegatables\bin\Debug\Vegatables.pdb
+C:\Users\tbele\source\repos\MVC\Vegatables\obj\Debug\Vegatables.csproj.AssemblyReference.cache
+C:\Users\tbele\source\repos\MVC\Vegatables\obj\Debug\Vegatables.csproj.CoreCompileInputs.cache
+C:\Users\tbele\source\repos\MVC\Vegatables\obj\Debug\Vegatables.exe
+C:\Users\tbele\source\repos\MVC\Vegatables\obj\Debug\Vegatables.pdb

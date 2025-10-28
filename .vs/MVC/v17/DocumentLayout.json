@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|d:\\tonyabelezireva\\projects -old comp\\repos\\mvc\\vegatables\\views\\display.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|solutionrelative:vegatables\\views\\display.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\vegatables\\controlers\\vegatablecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|solutionrelative:vegatables\\controlers\\vegatablecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\vegatables\\models\\vegetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2ADB477-CD42-4CA6-8D96-1F2AEA6C55AF}|Vegatables\\Vegatables.csproj|solutionrelative:vegatables\\models\\vegetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VegatableController.cs",
+              "DocumentMoniker": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Controlers\\VegatableController.cs",
+              "RelativeDocumentMoniker": "Vegatables\\Controlers\\VegatableController.cs",
+              "ToolTip": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Controlers\\VegatableController.cs",
+              "RelativeToolTip": "Vegatables\\Controlers\\VegatableController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T06:40:38.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vegetables.cs",
+              "DocumentMoniker": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Models\\Vegetables.cs",
+              "RelativeDocumentMoniker": "Vegatables\\Models\\Vegetables.cs",
+              "ToolTip": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Models\\Vegetables.cs",
+              "RelativeToolTip": "Vegatables\\Models\\Vegetables.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T06:40:31.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Display.cs",
+              "DocumentMoniker": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Views\\Display.cs",
+              "RelativeDocumentMoniker": "Vegatables\\Views\\Display.cs",
+              "ToolTip": "D:\\TonyaBelezireva\\ProjectS -old comp\\repos\\MVC\\Vegatables\\Views\\Display.cs",
+              "RelativeToolTip": "Vegatables\\Views\\Display.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T06:40:27.172Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 541,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
